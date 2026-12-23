@@ -197,3 +197,12 @@
 # shapes = [Circle(5), Rectangle(54,2)]
 # for i in shapes:
 #     i.area()
+
+
+secret = 7
+while True:
+    number = int(input('Угадай число: '))
+    if number == secret:
+        print('Правильно!')
+        break
+    print('не угадала , попробуй ещё')
